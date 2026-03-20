@@ -2,7 +2,7 @@ import Button from '../ui/Button';
 
 const AboutSection = () => {
   return (
-    <section className="relative z-20 py-20 px-6 md:px-12 lg:px-20 bg-transparent flex flex-col items-center">
+    <section id="about" className="relative z-20 py-20 px-6 md:px-12 lg:px-20 bg-transparent flex flex-col items-center">
       <div className="container mx-auto max-w-6xl flex flex-col items-center">
         {/* Header Text */}
         <div className="text-center mb-16 flex flex-col items-center">
